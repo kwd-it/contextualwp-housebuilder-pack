@@ -83,7 +83,7 @@ Meta key candidates: extend **`contextualwp_housebuilder_plot_meta_key_candidate
 
 ## Requirements
 
-- WordPress: **6.4+**
+- WordPress: **6.4+** (tested up to **7.2**)
 - PHP: **8.3+**
 - ContextualWP core: **1.3.3+**
 

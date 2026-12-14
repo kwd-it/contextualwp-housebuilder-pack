@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+### Changed
+
+- **Tested up to WordPress 7.2.** The plugin header's `Tested up to` moves from 6.8 to **7.2** after a regression pass on a disposable, non-client WordPress 7.2 site (PHP 8.3, MySQL 5.7, ACF 6.8.13, ContextualWP 1.3.8) with synthetic fixtures: activation and admin notices with core active and inactive, the three bootstrap cases, the baseline versus with-pack export comparison, and the plots feed (fields, completeness signals, permissions, pagination) ingested by Contextual Console. The minimum WordPress version (6.4), PHP version (8.3) and minimum core version (1.3.3) are unchanged, and no runtime code changed.
+
 ## 0.4.9 - 2026-11-26
 
 ### Fixed

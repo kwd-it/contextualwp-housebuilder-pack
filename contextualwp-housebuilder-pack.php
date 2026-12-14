@@ -5,7 +5,7 @@
  * Description:       Housebuilder sector pack for ContextualWP. Relationship hints, schema interpretation, ACF semantic tagging, and a read-only authenticated plots REST feed; public reference for sector packs.
  * Version:           0.4.9
  * Requires at least: 6.4
- * Tested up to:      6.8
+ * Tested up to:      7.2
  * Requires PHP:      8.3
  * Author:            Kirk Johnston / KWD-IT
  * License:           GPL-2.0-or-later
