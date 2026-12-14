@@ -11,7 +11,7 @@ ContextualWP Housebuilder Pack is a WordPress sector pack plugin for ContextualW
 
 ## Platform
 
-- WordPress 6.4 or later (tested up to 6.8), PHP 8.3 or later, ContextualWP core 1.3.3 or later. The plugin header, `composer.json`, the minimum core constant and `README.md` must agree.
+- WordPress 6.4 or later (tested up to 7.2), PHP 8.3 or later, ContextualWP core 1.3.3 or later. The plugin header, `composer.json`, the minimum core constant and `README.md` must agree.
 
 ## Conventions
 
